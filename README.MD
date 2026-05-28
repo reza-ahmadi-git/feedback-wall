@@ -18,14 +18,6 @@ A clean and interactive feedback board where users can submit public feedback fo
 
 ---
 
-## 📸 Screenshots
-
-
-![Default View](./assets/images/screenshot1.png)
-
-
----
-
 ## 🗂 Project Structure
 
 ```
