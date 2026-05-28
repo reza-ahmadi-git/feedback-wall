@@ -20,9 +20,9 @@ A clean and interactive feedback board where users can submit public feedback fo
 
 ## 📸 Screenshots
 
-```md
+
 ![Default View](./assets/images/screenshot1.png)
-```
+
 
 ---
 
